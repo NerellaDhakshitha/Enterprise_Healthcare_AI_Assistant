@@ -1,4 +1,4 @@
-Enterprise Healthcare AI Knowledge Assistant
+<b> Enterprise Healthcare AI Knowledge Assistant</b>
 
 Agentic RAG | Gemini LLM | LangGraph | ChromaDB | FastAPI
 
